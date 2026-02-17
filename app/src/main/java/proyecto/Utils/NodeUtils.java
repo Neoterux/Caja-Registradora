@@ -1,6 +1,6 @@
 package proyecto.Utils;
 
-import com.sun.javafx.scene.control.skin.TableHeaderRow;
+import javafx.scene.control.skin.TableHeaderRow;
 import java.util.Arrays;
 import java.util.List;
 import javafx.beans.value.ObservableValue;
